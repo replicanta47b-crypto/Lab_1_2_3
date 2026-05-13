@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\proxy\\animalproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\proxy\\animalproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\flyweight\\animalflyweight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\flyweight\\animalflyweight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\facade\\animalfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\facade\\animalfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\decorator\\animaldecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\decorator\\animaldecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\composite\\animalcomposite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\composite\\animalcomposite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\bridge\\animalbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\bridge\\animalbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\structural\\adapter\\animaladapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:structural\\adapter\\animaladapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\abstractfactory\\animalsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\abstractfactory\\animalsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\builder\\animalprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\builder\\animalprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\factory\\animalshelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\factory\\animalshelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\factorymethod\\animaltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\factorymethod\\animaltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\prototype\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\prototype\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|d:\\study\\4_term\\artem_patterns\\lab_1\\creational\\singleton\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A501847-93B0-782A-D1CD-72AA6C89511F}|Lab_1.csproj|solutionrelative:creational\\singleton\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnimalProxy.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Proxy\\AnimalProxy.cs",
+              "RelativeDocumentMoniker": "Structural\\Proxy\\AnimalProxy.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Proxy\\AnimalProxy.cs",
+              "RelativeToolTip": "Structural\\Proxy\\AnimalProxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:08:46.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnimalFlyweight.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Flyweight\\AnimalFlyweight.cs",
+              "RelativeDocumentMoniker": "Structural\\Flyweight\\AnimalFlyweight.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Flyweight\\AnimalFlyweight.cs",
+              "RelativeToolTip": "Structural\\Flyweight\\AnimalFlyweight.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:08:23.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:55:08.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnimalFacade.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Facade\\AnimalFacade.cs",
+              "RelativeDocumentMoniker": "Structural\\Facade\\AnimalFacade.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Facade\\AnimalFacade.cs",
+              "RelativeToolTip": "Structural\\Facade\\AnimalFacade.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:07:58.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnimalDecorator.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Decorator\\AnimalDecorator.cs",
+              "RelativeDocumentMoniker": "Structural\\Decorator\\AnimalDecorator.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Decorator\\AnimalDecorator.cs",
+              "RelativeToolTip": "Structural\\Decorator\\AnimalDecorator.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:07:33.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AnimalComposite.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Composite\\AnimalComposite.cs",
+              "RelativeDocumentMoniker": "Structural\\Composite\\AnimalComposite.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Composite\\AnimalComposite.cs",
+              "RelativeToolTip": "Structural\\Composite\\AnimalComposite.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:07:11.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AnimalBridge.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Bridge\\AnimalBridge.cs",
+              "RelativeDocumentMoniker": "Structural\\Bridge\\AnimalBridge.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Bridge\\AnimalBridge.cs",
+              "RelativeToolTip": "Structural\\Bridge\\AnimalBridge.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwBQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:06:34.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AnimalAdapter.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Adapter\\AnimalAdapter.cs",
+              "RelativeDocumentMoniker": "Structural\\Adapter\\AnimalAdapter.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Structural\\Adapter\\AnimalAdapter.cs",
+              "RelativeToolTip": "Structural\\Adapter\\AnimalAdapter.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T23:05:43.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnimalSound.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\AbstractFactory\\AnimalSound.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\AnimalSound.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\AbstractFactory\\AnimalSound.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\AnimalSound.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvykAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:05:19.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnimalProfile.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Builder\\AnimalProfile.cs",
+              "RelativeDocumentMoniker": "Creational\\Builder\\AnimalProfile.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Builder\\AnimalProfile.cs",
+              "RelativeToolTip": "Creational\\Builder\\AnimalProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:04:26.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AnimalShelter.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Factory\\AnimalShelter.cs",
+              "RelativeDocumentMoniker": "Creational\\Factory\\AnimalShelter.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Factory\\AnimalShelter.cs",
+              "RelativeToolTip": "Creational\\Factory\\AnimalShelter.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wBcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:03:45.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AnimalTrainer.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\FactoryMethod\\AnimalTrainer.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\AnimalTrainer.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\FactoryMethod\\AnimalTrainer.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\AnimalTrainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:03:05.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Prototype\\Animal.cs",
+              "RelativeDocumentMoniker": "Creational\\Prototype\\Animal.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Prototype\\Animal.cs",
+              "RelativeToolTip": "Creational\\Prototype\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:01:42.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Director.cs",
+              "DocumentMoniker": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Singleton\\Director.cs",
+              "RelativeDocumentMoniker": "Creational\\Singleton\\Director.cs",
+              "ToolTip": "D:\\STUDY\\4_term\\artem_patterns\\Lab_1\\Creational\\Singleton\\Director.cs",
+              "RelativeToolTip": "Creational\\Singleton\\Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:01:13.51Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

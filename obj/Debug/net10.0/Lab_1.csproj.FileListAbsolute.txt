@@ -1,0 +1,28 @@
+D:\STUDY\4_term\artem_patterns\Lab_1\bin\Debug\net10.0\Lab_1.exe
+D:\STUDY\4_term\artem_patterns\Lab_1\bin\Debug\net10.0\Lab_1.deps.json
+D:\STUDY\4_term\artem_patterns\Lab_1\bin\Debug\net10.0\Lab_1.runtimeconfig.json
+D:\STUDY\4_term\artem_patterns\Lab_1\bin\Debug\net10.0\Lab_1.dll
+D:\STUDY\4_term\artem_patterns\Lab_1\bin\Debug\net10.0\Lab_1.pdb
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.AssemblyInfoInputs.cache
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.AssemblyInfo.cs
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.csproj.CoreCompileInputs.cache
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.dll
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\refint\Lab_1.dll
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.pdb
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\Lab_1.genruntimeconfig.cache
+D:\STUDY\4_term\artem_patterns\Lab_1\obj\Debug\net10.0\ref\Lab_1.dll
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\bin\Debug\net10.0\Lab_1.exe
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\bin\Debug\net10.0\Lab_1.deps.json
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\bin\Debug\net10.0\Lab_1.runtimeconfig.json
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\bin\Debug\net10.0\Lab_1.dll
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\bin\Debug\net10.0\Lab_1.pdb
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.AssemblyInfoInputs.cache
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.AssemblyInfo.cs
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.csproj.CoreCompileInputs.cache
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.dll
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\refint\Lab_1.dll
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.pdb
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\Lab_1.genruntimeconfig.cache
+C:\Users\artem\Desktop\Lab_1 & 2\Lab_1\obj\Debug\net10.0\ref\Lab_1.dll
